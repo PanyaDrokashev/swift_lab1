@@ -7,5 +7,10 @@
 
 import Foundation
 
-print("Hello, World!")
+func main() {
+    let shelf: BookShelfProtocol = BookShelf() // или newBookShelf(), если есть фабрика
+        
+    runConsoleInterface(shelf: shelf)
+}
 
+main()
